@@ -17,7 +17,7 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 app = FastAPI(title="AI Trip Planner API", version="1.1")
 
-MIN_BUDGET = 4000
+MIN_BUDGET = 1999
 
 # ------------------------------------------------
 # ENABLE CORS (VERY IMPORTANT FOR FRONTEND INTEGRATION)
