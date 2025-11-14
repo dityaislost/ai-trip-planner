@@ -86,7 +86,7 @@ async def generator_agent(req, optimized_plan):
     prompt = (
         f"Create a detailed {req.days}-day travel itinerary for {req.travellers} travellers "
         f"going to {req.destination}. "
-        f"Trip dates: {req.start_date} to {req.end_date}. "
+        f"Trip dates: {req.start_date} to {req.end_date}. only accept future travel dates. not past dates. "
         f"Total budget: ₹{req.budget}. "
         f"Interests: {', '.join(req.interests)}.\n\n"
         f"Use these selected flight, hotel, and activities: {optimized_plan}\n\n"
